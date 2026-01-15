@@ -1,0 +1,28 @@
+{
+    "navigation": {
+        "home": "index.html",
+        "download": "download.html",
+        "premium": "premium.html",
+        "privacy": "privacy-policy.html"
+    },
+    "hero": {
+        "download_btn": "download.html",
+        "premium_btn": "premium.html"
+    },
+    "downloads": {
+        "android_global_64": "#",
+        "android_global_32": "#",
+        "android_vng_64": "#",
+        "android_vng_32": "#",
+        "windows_placeholder": "Coming Soon",
+        "ios_placeholder": "Coming Soon"
+    },
+    "premium": {
+        "purchase_link": "https://axvteam.mysellauth.com/product/axvteam-premium"
+    },
+    "socials": {
+        "discord": "https://discord.gg/arceus",
+        "youtube": "https://youtube.com/@axvteam",
+        "instagram": "https://instagram.com/axvteam"
+    }
+}
